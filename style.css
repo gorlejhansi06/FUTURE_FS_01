@@ -1,0 +1,195 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#020617;
+}
+
+.logo{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+
+/* HOME */
+
+#home{
+text-align:center;
+padding:120px 20px;
+}
+
+#home h1{
+font-size:48px;
+color:#38bdf8;
+}
+
+#home p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:6px;
+}
+
+
+/* SECTIONS */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+h2{
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+
+/* SKILLS */
+
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+max-width:700px;
+margin:auto;
+}
+
+.skill{
+background:#1e293b;
+padding:20px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skill:hover{
+background:#334155;
+transform:scale(1.05);
+}
+
+
+/* PROJECTS */
+
+.projects-container{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.project{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:400px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+
+/* LINKS */
+
+a{
+color:#38bdf8;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+
+section{
+
+padding:50px;
+text-align:center;
+
+}
+
+.skills-container{
+
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+
+}
+
+.skill{
+
+background:#1e293b;
+padding:15px;
+margin:10px;
+border-radius:8px;
+
+}
+
+.project{
+
+background:#1e293b;
+padding:25px;
+margin:20px auto;
+width:70%;
+border-radius:10px;
+
+}
+
+.project h3{
+
+color:#38bdf8;
+
+}
+
+a{
+
+color:#38bdf8;
+
+}
+
+footer{
+
+text-align:center;
+padding:20px;
+background:#020617;
+
+}
